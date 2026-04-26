@@ -1,4 +1,4 @@
-package com.book.rational.thought
+package com.bookofreasonedthinking
 
 import android.app.Application
 import com.facebook.react.PackageList

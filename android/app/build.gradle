@@ -77,9 +77,9 @@ android {
     buildToolsVersion rootProject.ext.buildToolsVersion
     compileSdk rootProject.ext.compileSdkVersion
 
-    namespace "com.book.rational.thought"
+    namespace "com.bookofreasonedthinking"
     defaultConfig {
-        applicationId "com.book.rational.thought"
+        applicationId "com.bookofreasonedthinking"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
         versionCode 1

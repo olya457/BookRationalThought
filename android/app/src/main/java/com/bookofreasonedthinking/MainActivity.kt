@@ -1,4 +1,4 @@
-package com.book.rational.thought
+package com.bookofreasonedthinking
 
 import com.facebook.react.ReactActivity
 import com.facebook.react.ReactActivityDelegate
